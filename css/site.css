@@ -95,10 +95,15 @@ p, ul, ol { margin: 0; }
 .hero .button-line { background: transparent; color: #fff; border-color: #8fb0c6; }
 .hero :focus-visible { outline-color: #5fd6c2; }
 .partners { display: block; width: 280px; margin-top: 36px; }
+/* Newsletter line under the heading */
+.notice { background: var(--panel); padding: 16px 0; }
+.notice .wrap { display: block; }
+.notice a { font-weight: 600; }
+
 /* Sections */
 section.wrap { padding-top: 60px; }
 section.wrap > h2 { margin-bottom: 14px; }
-.intro-line { max-width: 46em; font-size: 1.125rem; color: var(--soft); }
+.intro-line { overflow-wrap: anywhere; max-width: 46em; font-size: 1.125rem; color: var(--soft); }
 .flow { max-width: 46em; margin-top: 36px; }
 .flow > * + * { margin-top: 40px; }
 section > h2 + .flow { margin-top: 0; }
