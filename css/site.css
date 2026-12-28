@@ -96,8 +96,9 @@ p, ul, ol { margin: 0; }
 .hero :focus-visible { outline-color: #5fd6c2; }
 .partners { display: block; width: 280px; margin-top: 36px; }
 /* Newsletter line under the heading */
-.notice { background: var(--panel); padding: 16px 0; }
-.notice .wrap { display: block; }
+.notice { margin-top: 32px; }
+.notice .wrap { display: block; background: var(--panel); border-radius: 4px; padding: 16px 28px; }
+.notice + section.wrap { padding-top: 44px; }
 .notice a { font-weight: 600; }
 
 /* Sections */
@@ -196,6 +197,8 @@ footer :focus-visible { outline-color: #5fd6c2; }
 @media (max-width: 560px) {
   .wrap { width: calc(100% - 36px); }
   .hero h1 { font-size: 1.75rem; }
+  .notice { margin-top: 20px; }
+  .notice .wrap { padding: 14px 18px; }
   .team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .partners { width: 240px; }
 }
