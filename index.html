@@ -1,537 +1,451 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" data-theme="light">
+
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="The website for the Translational Machine Intelligence Lab at Imperial College London.">
-  <meta name="author" content="Alex Capstick and Payam Barnaghi">
-  <meta property="og:title" content="TMI Lab Imperial" />
-  <meta property="og:type" content="website" />
-  <meta property="og:description"
-    content="The lab website for the Translational Machine Intelligence Lab at Imperial College London." />
-  <meta property="og:url" content="https://tmi-lab.github.io/" />
-  <meta property="og:image" content="https://tmi-lab.github.io/assets/website_preview.jpg" />
-  <meta property="og:image:width" content="1687" />
-  <meta property="og:image:height" content="932" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <link rel="shortcut icon" href="./assets/favicon.svg" />
-
-  <title>TMI Lab</title>
-  <!-- Bootstrap core CSS -->
-  <link href="css/bootstrap.css" rel="stylesheet">
-  <!-- Custom CSS for the 'One Page Wonder' Template -->
-  <link href="css/one-page-wonder.css" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Translational Machine Intelligence Lab, Imperial College London</title>
+  <meta name="description" content="The Translational Machine Intelligence Lab at Imperial College London develops machine learning for dementia and for rare and complex conditions in children.">
+  <meta property="og:title" content="Translational Machine Intelligence Lab">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="The Translational Machine Intelligence Lab at Imperial College London develops machine learning for dementia and for rare and complex conditions in children.">
+  <meta property="og:url" content="https://tmi-lab.github.io/">
+  <meta property="og:image" content="https://tmi-lab.github.io/assets/website_preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Translational Machine Intelligence Lab">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://tmi-lab.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) { }
+  </script>
 </head>
 
 <body>
+  <a class="skip" href="#main">Skip to the main content</a>
 
-  <nav class="navbar navbar-fixed-top navbar-inverse" role="navigation">
-    <div class="container">
-      <div class="navbar-header">
-        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
-          <span class="sr-only">Toggle navigation</span>
-          <span class="icon-bar"></span>
-          <span class="icon-bar"></span>
-          <span class="icon-bar"></span>
-        </button>
-        <a class="navbar-brand" href="#">TMI-Lab</a>
-        <div class="theme-button-phone">
-          <label class="theme-switch">
-            <input type="checkbox" id="checkbox1" />
-            <div class="slider round"></div>
-          </label>
-        </div>
-
-      </div>
-
-      <!-- Collect the nav links, forms, and other content for toggling -->
-      <div class="collapse navbar-collapse navbar-ex1-collapse">
-        <ul class="nav navbar-nav">
-          <!--<li><a href="#people">People</a></li>-->
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#teaching">Teaching</a></li>
+  <header class="bar">
+    <div class="wrap">
+      <a class="brand" href="#top_page">TMI Lab</a>
+      <button type="button" class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="#people">Team</a></li>
+          <li><a href="#projects">Research</a></li>
           <li><a href="#publications">Publications</a></li>
+          <li><a href="#software">Software</a></li>
+          <li><a href="#teaching">Teaching</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <div class="theme-button-computer">
-          <label class="theme-switch">
-            <input type="checkbox" id="checkbox2" />
-            <div class="slider round"></div>
-          </label>
+      </nav>
+      <button type="button" class="theme" aria-pressed="false">Dark theme</button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" id="top_page">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Translational Machine Intelligence Lab</h1>
+          <p class="when"><a href="https://www.imperial.ac.uk/people/p.barnaghi" target="_blank" rel="noopener">Payam Barnaghi</a>, Department of Brain Sciences</p>
+          <p class="actions">
+            <a class="button" href="#publications">See our publications</a>
+            <a class="button button-line" href="#software">Use our software and data</a>
+          </p>
+          <img class="partners" src="assets/logo.svg" alt="Imperial College London and the UK Dementia Research Institute" width="971" height="97">
         </div>
-      </div><!-- /.navbar-collapse -->
-    </div><!-- /.container -->
+      </div>
+    </section>
 
-  </nav>
-
-  <div class="header-image">
-
-    <div class="headline" id="top_page">
-      <div class="container">
-        <h1>Translational Machine Intelligence Lab</h1>
-        <h2>
-          Payam Barnaghi, Department of Brain Sciences
-        </h2>
-        <div class="brand-logo-container">
-          <image class="brand-logo-image" src="./assets/logo.svg"></image>
+    <section class="wrap" id="people" aria-labelledby="people-h">
+      <h2 id="people-h">Team</h2>
+      <ul class="team">
+        <li class="phd"><img src="assets/team/iona_biggart.jpg" alt="" width="400" height="400" loading="lazy"><span class="name"><a href="https://www.linkedin.com/in/iona-biggart-b6144a1a9" target="_blank" rel="noopener">Iona Biggart</a></span><span class="sr-only">, PhD student</span></li>
+        <li class="phd"><img src="assets/team/antigone_fogel.jpg" alt="" width="400" height="400" loading="lazy"><span class="name"><a href="https://profiles.imperial.ac.uk/antigone.fogel23" target="_blank" rel="noopener">Antigone Fogel</a></span><span class="sr-only">, PhD student</span></li>
+        <li class="phd"><img src="assets/team/anastasia_gailly_de_taurines.jpg" alt="" width="400" height="400" loading="lazy"><span class="name"><a href="https://profiles.imperial.ac.uk/anastasia.gailly-de-taurines21" target="_blank" rel="noopener">Anastasia Gailly de Taurines</a></span><span class="sr-only">, PhD student</span></li>
+        <li class="phd"><img src="assets/team/zeinab_ghannam.jpg" alt="" width="400" height="400" loading="lazy"><span class="name">Zeinab Ghannam</span><span class="sr-only">, PhD student</span></li>
+        <li class="phd"><img src="assets/team/tom_jodrell.jpg" alt="" width="400" height="400" loading="lazy"><span class="name"><a href="https://www.linkedin.com/in/tom-jodrell-b189092a9/" target="_blank" rel="noopener">Tom Jodrell</a></span><span class="sr-only">, PhD student</span></li>
+        <li class="phd"><img src="assets/team/olivia_pownall.jpg" alt="" width="400" height="400" loading="lazy"><span class="name"><a href="https://www.linkedin.com/in/oliviapownall/" target="_blank" rel="noopener">Olivia Pownall</a></span><span class="sr-only">, PhD student</span></li>
+        <li class="phd"><img src="assets/team/marco_reed.jpg" alt="" width="400" height="400" loading="lazy"><span class="name"><a href="https://www.linkedin.com/in/marco-reed-48b18a251/" target="_blank" rel="noopener">Marco Reed</a></span><span class="sr-only">, PhD student</span></li>
+        <li class="phd"><img src="assets/team/louise_rigny.jpg" alt="" width="400" height="400" loading="lazy"><span class="name">Louise Rigny</span><span class="sr-only">, PhD student</span></li>
+        <li class="phd"><img src="assets/team/ivan_savchuk.jpg" alt="" width="400" height="400" loading="lazy"><span class="name">Ivan Savchuk <span class="note">(visiting - collaboration with the DZNE)</span></span><span class="sr-only">, PhD student</span></li>
+        <li class="phd"><img src="assets/team/chloe_walsh.jpg" alt="" width="400" height="400" loading="lazy"><span class="name"><a href="https://profiles.imperial.ac.uk/c.walsh22" target="_blank" rel="noopener">Chloe Walsh</a></span><span class="sr-only">, PhD student</span></li>
+        <li class="researcher"><img src="assets/team/nan_fletcher_lloyd.jpg" alt="" width="400" height="400" loading="lazy"><span class="name"><a href="https://profiles.imperial.ac.uk/nan.fletcher-lloyd17" target="_blank" rel="noopener">Nan Fletcher-Lloyd</a></span><span class="sr-only">, Postdoc</span></li>
+        <li class="faculty"><img src="assets/team/samaneh_kouchaki.jpg" alt="" width="400" height="400" loading="lazy"><span class="name">Samaneh Kouchaki</span><span class="sr-only">, Senior lecturer</span></li>
+        <li class="faculty"><img src="assets/team/payam_barnaghi.jpg" alt="" width="400" height="400" loading="lazy"><span class="name"><a href="https://www.imperial.ac.uk/people/p.barnaghi" target="_blank" rel="noopener">Payam Barnaghi</a></span><span class="sr-only">, Professor, lab lead</span></li>
+      </ul>
+      <ul class="legend" aria-label="Frame colours by role">
+        <li class="phd">PhD student</li>
+        <li class="researcher">Postdoc</li>
+        <li class="faculty">Faculty</li>
+      </ul>
+      <details id="tmi-lab-team">
+        <summary>Read about our team</summary>
+        <div class="bios">
+          <p><strong>Iona Biggart</strong> holds a BSc from ETH Zurich and an MSc in Translational Neuroscience from Imperial College London. Her PhD, joint between Great Ormond Street Hospital (GOSH) and Imperial, develops AI tools that support the diagnosis of rare diseases.</p>
+          <p><strong>Antigone Fogel</strong> holds a BSc in Behavioural Neuroscience from the University of British Columbia and an MSc in Translational Neuroscience from Imperial College London. Her PhD uses large-scale electronic health records and explainable machine learning to predict dementia risk and model how the disease develops.</p>
+          <p><strong>Anastasia Gailly de Taurines</strong> completed a BSc in Neuroscience at King’s College London and an MSc in Translational Neuroscience at Imperial College London. Her research covers MRI-based biomarkers and machine learning models for dementia.</p>
+          <p><strong>Zeinab Ghannam</strong> holds a BEng in Informatics Engineering and an MSc in Artificial Intelligence from Loughborough University. Her PhD uses causal and machine learning methods to detect Alzheimer’s disease and vascular dementia earlier and to understand their causes.</p>
+          <p><strong>Tom Jodrell</strong> studied Physics at Durham University, where he worked on neutral atom quantum computing, followed by an MSc in AI at Imperial College London. He studies how the progression of dementia can be forecast to improve quality of life through care at home and in the clinic.</p>
+          <p><strong>Marco Reed</strong> completed a BSc in Biochemistry at the University of Bristol and an MSc in Translational Neuroscience at Imperial College London. His PhD develops generative modelling and representation learning methods for the health records of children with rare and complex diseases.</p>
+          <p><strong>Louise Rigny</strong> completed a BSc in Applied Medical Sciences at UCL and an MSc in Translational Neuroscience at Imperial College London. She is a Data Scientist at GOSH DRIVE and a PhD candidate in Machine Intelligence for Medicine.</p>
+          <p><strong>Ivan Savchuk</strong> is a visiting PhD student who works with the lab in collaboration with the German Center for Neurodegenerative Diseases (DZNE).</p>
+          <p><strong>Chloe Walsh</strong> holds a BSc in Pharmacology and an MSc in Clinical Neuroscience, and works in clinical trial delivery at Surrey and Borders Partnership NHS Foundation Trust. Her PhD applies machine learning to healthcare records to find early patterns that come before a dementia diagnosis.</p>
+          <p><strong>Nan Fletcher-Lloyd</strong> is a postdoctoral research associate in the lab. She holds a BSc in Biotechnology, an MSc in Translational Neuroscience and a PhD in Machine Learning for Healthcare from Imperial College London.</p>
+          <p><strong>Samaneh Kouchaki</strong> is a senior lecturer in AI for Healthcare. Her expertise covers compact language models, transformer-based genomics modelling and multimodal representation learning.</p>
+          <p><strong>Payam Barnaghi</strong> studied computer engineering (BSc), machine intelligence and robotics (MSc) and artificial intelligence (PhD). He is Professor of Machine Intelligence Applied to Medicine. He works on AI tools for diagnosing and monitoring neurological, complex and rare conditions, to inform clinical practice and health policy.</p>
         </div>
+      </details>
+      <p class="credit">Recent alumni are Alexander Capstick, Nivedita Bijlani, Yushan Huang and William Li (PhD), Yu Chen, Francesca Palermo and Tianyu Cui (postdoctoral researchers), Nathalia Céspedes and Ruxandra Mihai (researchers), and Jin Cui (MPhil).</p>
+    </section>
+
+    <section class="wrap" id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Research</h2>
+      <p class="intro-line">We develop machine learning that helps clinicians detect dementia earlier, support people living with dementia, and care for children with rare and complex conditions. We use combined health records, imaging, genomics, proteomics and data collected at home to build models that are predictive, explainable and ready to test in clinical care. We work with clinicians and with people who have lived experience. We believe AI technology in medicine should empower the people who provide care for others.</p>
+      <div class="themes">
+      <h3>Earlier detection of dementia</h3>
+      <p>We analyse signs and patterns of dementia in health records, sleep, speech and brain imaging. In data from 10,730 people in UK Biobank with Alzheimer’s disease or vascular dementia, we found that some related conditions appear up to 20 years before the diagnosis.</p>
+      <ul>
+        <li><a href="https://doi.org/10.1002/dad2.70265" target="_blank" rel="noopener">Temporal comorbidity patterns</a></li>
+        <li><a href="https://doi.org/10.1038/s41746-026-02964-0" target="_blank" rel="noopener">Sleep and cognitive decline</a></li>
+        <li><a href="https://doi.org/10.1038/s43856-025-01263-1" target="_blank" rel="noopener">Spoken language as a biomarker</a> (in collaboration with and led by Vaidyanathan Lab and Geranmayeh Lab)</li>
+      </ul>
+      <h3>Alzheimer’s disease beyond the brain</h3>
+      <p>We study how changes across the body, including in metabolism, inflammation and the cardiovascular system, may contribute to Alzheimer’s disease.</p>
+      <ul>
+        <li><a href="https://doi.org/10.1038/s43856-026-01831-z" target="_blank" rel="noopener">A systemic approach to Alzheimer’s disease</a></li>
+      </ul>
+      <h3>Dementia care</h3>
+      <p>We develop models that help families and care teams by analysing and estimating progression trajectories. They predict how quickly a person’s memory and daily skills may change, and use data from sensors at home to flag agitation and infection.</p>
+      <ul>
+        <li><a href="https://doi.org/10.1038/s43856-026-01432-w" target="_blank" rel="noopener">Rates of cognitive and functional decline</a></li>
+        <li><a href="https://doi.org/10.1016/j.eclinm.2024.103032" target="_blank" rel="noopener">Agitation at home</a></li>
+        <li><a href="https://doi.org/10.1038/s41746-023-00995-5" target="_blank" rel="noopener">Urinary tract infection</a></li>
+      </ul>
+      <h3>Rare and complex conditions in children</h3>
+      <p>We develop digital consultation tools with clinicians at Great Ormond Street Hospital. Using the records of 1,522 cases in children’s cardiology, our models predicted whether a hospital stay would be short or long, and found similar past cases to support decisions.</p>
+      <ul>
+        <li><a href="https://doi.org/10.1038/s41467-026-73021-3" target="_blank" rel="noopener">Prediction and similar cases in cardiology</a></li>
+        <li><a href="https://doi.org/10.1016/j.eclinm.2025.103255" target="_blank" rel="noopener">Early warning in intensive care</a></li>
+      </ul>
+      <h3>Machine learning that clinicians can trust</h3>
+      <p>We design methods for the kind of data that healthcare produces, which is often noisy, incomplete and short of labels. This includes using large language models to bring expert knowledge into simpler models, and learning from sources of unknown reliability.</p>
+      <ul>
+        <li><a href="https://proceedings.mlr.press/v267/capstick25a.html" target="_blank" rel="noopener">AutoElicit</a></li>
+        <li><a href="https://proceedings.mlr.press/v267/chen25f.html" target="_blank" rel="noopener">Transformers for time series</a></li>
+        <li><a href="https://doi.org/10.1016/j.inffus.2025.103239" target="_blank" rel="noopener">Unreliable data sources</a></li>
+      </ul>
+      </div>
+      <h3 class="more-h">Acknowledgements</h3>
+      <p class="thanks">We are grateful to the patients and study participants who donate their data to our research, and to their families and carers. We also thank our collaborators and our funders. Our work would not be possible without them.</p>
+      <p class="credit funders">Our research has been supported by the UK Dementia Research Institute (UK DRI), the Medical Research Council (MRC), Alzheimer’s Research UK, Alzheimer’s Society, the UKRI Engineering and Physical Sciences Research Council (EPSRC), the National Institute for Health and Care Research (NIHR), the Wellcome Trust, the NIHR Imperial Biomedical Research Centre (BRC), Great Ormond Street Hospital and the Royal Academy of Engineering.</p>
+    </section>
+
+    <section class="wrap" id="publications" aria-labelledby="publications-h">
+      <h2 id="publications-h">Publications</h2>
+      <p class="intro-line">These are selected papers since 2023. The full record is on <a href="https://scholar.google.co.uk/citations?hl=en&amp;user=D6R2cnwAAAAJ" target="_blank" rel="noopener">Google Scholar</a> and the <a href="https://profiles.imperial.ac.uk/p.barnaghi/publications" target="_blank" rel="noopener">Imperial profile</a> of Payam Barnaghi. You can also <a href="assets/publications-2023-2026.bib" download>download this list as BibTeX</a>.</p>
+      <div class="filter" role="group" aria-label="Show papers by topic" hidden>
+        <button type="button" data-topic="all" aria-pressed="true">All papers</button>
+        <button type="button" data-topic="dementia" aria-pressed="false">Dementia and ageing</button>
+        <button type="button" data-topic="children" aria-pressed="false">Children’s health</button>
+        <button type="button" data-topic="methods" aria-pressed="false">Machine learning methods</button>
+        <button type="button" data-topic="health" aria-pressed="false">Wider healthcare</button>
+      </div>
+      <p class="sr-only" id="filter-status" aria-live="polite"></p>
+      <!-- To add a paper, copy one <li> block, paste it at the top of its year and change the text and links.
+           data-topics takes one or more of: dementia children methods health -->
+      <details class="year" open>
+        <summary>2026</summary>
+        <ul class="pubs">
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1038/s43856-026-01831-z" target="_blank" rel="noopener">Applying a systemic approach that extends beyond the brain to Alzheimer’s disease pathogenesis</a></p>
+            <p class="pub-by">Payam Barnaghi, Antigone Fogel, Chloe Walsh, Ramin Nilforooshan, Valeria Ricotti, Thomas Voit</p>
+            <p class="pub-in"><cite>Communications Medicine</cite> 6, 475</p>
+          </li>
+          <li data-topics="health methods">
+            <p class="pub-title"><a href="https://doi.org/10.3389/fsci.2026.1810095" target="_blank" rel="noopener">Large language medicine: defining a new paradigm in human health</a></p>
+            <p class="pub-by">Ahmad Guni, Wanheng Hu, Jessica Morley, I. Glenn Cohen, Payam Barnaghi, Hutan Ashrafian</p>
+            <p class="pub-in"><cite>Frontiers in Science</cite> 4, 1810095</p>
+          </li>
+          <li data-topics="methods health">
+            <p class="pub-title"><a href="https://icml.cc/virtual/2026/workshop/54090" target="_blank" rel="noopener">Does Temporal Encoding Matter? Evidence from GRU-based Clinical Foundation Models</a></p>
+            <p class="pub-by">Marco Reed, Thomas Jodrell, Payam Barnaghi</p>
+            <p class="pub-in"><cite>ICML Workshop on Structured Data for Health</cite></p>
+          </li>
+          <li data-topics="methods health">
+            <p class="pub-title"><a href="https://arxiv.org/abs/2607.15447" target="_blank" rel="noopener">LLM4EHR: Aligning Clinical Time Series with Medical Event Sequences via Large Language Models</a></p>
+            <p class="pub-by">Jingteng Li, Alexander Capstick, Louise Rigny, Iona Biggart, Neil J Sebire, Payam Barnaghi</p>
+            <p class="pub-in"><cite>Preprint, arXiv</cite> 2607.15447</p>
+          </li>
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1038/s41746-026-02964-0" target="_blank" rel="noopener">Real-world deployment of remote sleep monitoring technologies reveals distinct patterns associated with cognitive decline</a></p>
+            <p class="pub-by">Nan Fletcher-Lloyd, Nathalia Céspedes Gómez, Alexander Capstick and 10 others, including Payam Barnaghi</p>
+            <p class="pub-in"><cite>npj Digital Medicine</cite> 9 <a class="code-link" href="https://github.com/tmi-lab/Sleep-Age-Dementia" target="_blank" rel="noopener">Code<span class="sr-only"> for Real-world deployment of remote sleep monitoring technologies reveals distinct patterns associated with cognitive decline</span></a></p>
+          </li>
+          <li data-topics="health methods">
+            <p class="pub-title"><a href="https://doi.org/10.1109/JIOT.2026.3718410" target="_blank" rel="noopener">Telemetry degradation and sequential stability in LLM-integrated IoT decision systems</a></p>
+            <p class="pub-by">Julio C. Amador Díaz López, Christopher Abou-Najm, Saksham Dawhan, Alina-Irina Serban, Payam Barnaghi, Ravi Vaidyanathan</p>
+            <p class="pub-in"><cite>IEEE Internet of Things Journal</cite> 13(19)</p>
+          </li>
+          <li data-topics="dementia methods">
+            <p class="pub-title"><a href="https://openreview.net/forum?id=WBfYPTTscP" target="_blank" rel="noopener">Trusted Convergence and Knowing What We Know Together: Privacy-Preserving Knowledge Discovery Across Neurodegenerative Disease Institutes</a></p>
+            <p class="pub-by">Ivan Savchuk, Iona Biggart, Sergio D. Sierra M. and 10 others, including Payam Barnaghi</p>
+            <p class="pub-in"><cite>ICML Workshop on AI for Science</cite></p>
+          </li>
+          <li data-topics="dementia methods">
+            <p class="pub-title"><a href="https://wp.doc.ic.ac.uk/bglocker/publication/taurines2026healthcom/" target="_blank" rel="noopener">Classical MRI Pipelines Rival Deep Learning for Dementia Classification: A Benchmarking Study</a></p>
+            <p class="pub-by">Anastasia Gailly de Taurines, Payam Barnaghi, Ben Glocker, Fiona Kekwick, Alexander Capstick, Paresh Malhotra</p>
+            <p class="pub-in"><cite>IEEE International Conference on E-health Networking, Application &amp; Services (Healthcom)</cite> <a class="code-link" href="https://github.com/tmi-lab/sake-public" target="_blank" rel="noopener">Code<span class="sr-only"> for Classical MRI Pipelines Rival Deep Learning for Dementia Classification: A Benchmarking Study</span></a></p>
+          </li>
+          <li data-topics="children">
+            <p class="pub-title"><a href="https://doi.org/10.1038/s41467-026-73021-3" target="_blank" rel="noopener">Clinically-applicable prediction of hospital stay and patient similarity retrieval in paediatric cardiology using machine learning</a></p>
+            <p class="pub-by">Louise Rigny, Iona Biggart, Kimberley Zakka and 13 others, including Payam Barnaghi</p>
+            <p class="pub-in"><cite>Nature Communications</cite> 17, 6370 <a class="code-link" href="https://github.com/tmi-lab/GOSH-EHR-cardiology" target="_blank" rel="noopener">Code<span class="sr-only"> for Clinically-applicable prediction of hospital stay and patient similarity retrieval in paediatric cardiology using machine learning</span></a></p>
+          </li>
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1038/s43856-026-01432-w" target="_blank" rel="noopener">Predicting rates of cognitive and functional decline in Alzheimer’s disease and mild cognitive impairment</a></p>
+            <p class="pub-by">Antigone Fogel, Chloe Walsh, Nan Fletcher-Lloyd, Paresh Malhotra, Mina Ryten, Ramin Nilforooshan, Payam Barnaghi</p>
+            <p class="pub-in"><cite>Communications Medicine</cite> 6, 193 <a class="code-link" href="https://github.com/tmi-lab/theia" target="_blank" rel="noopener">Code<span class="sr-only"> for Predicting rates of cognitive and functional decline in Alzheimer’s disease and mild cognitive impairment</span></a></p>
+          </li>
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1038/s43856-025-01263-1" target="_blank" rel="noopener">Evaluating spoken language as a biomarker for automated screening of cognitive impairment</a></p>
+            <p class="pub-by">Maria R Lima, Alexander Capstick, Fatemeh Geranmayeh, Ramin Nilforooshan, Maja Matarić, Ravi Vaidyanathan, Payam Barnaghi</p>
+            <p class="pub-in"><cite>Communications Medicine</cite> 6(1), 6</p>
+          </li>
+          <li data-topics="methods">
+            <p class="pub-title"><a href="https://doi.org/10.1016/j.asoc.2025.114195" target="_blank" rel="noopener">Modelling time-series data generation with diffusion models for triaxial data</a></p>
+            <p class="pub-by">Francisco M. Garcia-Moreno, Maria Jose Rodriguez-Fortiz, Payam Barnaghi, Maria Bermudez-Edo</p>
+            <p class="pub-in"><cite>Applied Soft Computing</cite> 186, 114195</p>
+          </li>
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1002/dad2.70265" target="_blank" rel="noopener">Temporal comorbidity patterns in Alzheimer’s disease and vascular dementia: A population-based observational study in UK Biobank</a></p>
+            <p class="pub-by">Chloe Walsh, Antigone Fogel, Ann-Kathrin Schalkamp, Vanessa Mabiala, Behnam Shariati, Cynthia Sandor, Mina Ryten, Ramin Nilforooshan, Payam Barnaghi</p>
+            <p class="pub-in"><cite>Alzheimer’s &amp; Dementia: Diagnosis, Assessment &amp; Disease Monitoring</cite> 18(1), e70265 <a class="code-link" href="https://github.com/tmi-lab/AD-VD-ChronologicalMapping" target="_blank" rel="noopener">Code<span class="sr-only"> for Temporal comorbidity patterns in Alzheimer’s disease and vascular dementia: A population-based observational study in UK Biobank</span></a></p>
+          </li>
+          <li data-topics="dementia methods">
+            <p class="pub-title"><a href="https://doi.org/10.1016/j.tjpad.2025.100398" target="_blank" rel="noopener">Towards an AI biomedical scientist: Accelerating discoveries in neurodegenerative disease</a></p>
+            <p class="pub-by">Kaleigh F Roberts, Eric C Landsness, Justin Reese and 32 others, including Payam Barnaghi</p>
+            <p class="pub-in"><cite>The Journal of Prevention of Alzheimer’s Disease</cite> 13(1), 100398</p>
+          </li>
+        </ul>
+      </details>
+      <details class="year">
+        <summary>2025</summary>
+        <ul class="pubs">
+          <li data-topics="methods">
+            <p class="pub-title"><a href="https://doi.org/10.1016/j.inffus.2025.103239" target="_blank" rel="noopener">Training neural networks on data sources with unknown reliability</a></p>
+            <p class="pub-by">Alexander Capstick, Francesca Palermo, Tianyu Cui, Payam Barnaghi</p>
+            <p class="pub-in"><cite>Information Fusion</cite> 123, 103239 <a class="code-link" href="https://github.com/tmi-lab/loss_adapted_plasticity" target="_blank" rel="noopener">Code<span class="sr-only"> for Training neural networks on data sources with unknown reliability</span></a></p>
+          </li>
+          <li data-topics="dementia health">
+            <p class="pub-title"><a href="https://doi.org/10.1038/s41597-025-05958-x" target="_blank" rel="noopener">The RESILIENT Dataset: Multimodal Monitoring of Ageing-Related Comorbidities and Cognitive Decline</a></p>
+            <p class="pub-by">Nathalia Céspedes Gómez, Yu Chen, Samaneh Kouchaki and 12 others, including Payam Barnaghi</p>
+            <p class="pub-in"><cite>Scientific Data</cite> 12(1), 1675 <a class="code-link" href="https://github.com/tmi-lab/Resilient-Platform-and-Dataset" target="_blank" rel="noopener">Code<span class="sr-only"> for The RESILIENT Dataset: Multimodal Monitoring of Ageing-Related Comorbidities and Cognitive Decline</span></a></p>
+          </li>
+          <li data-topics="dementia methods">
+            <p class="pub-title"><a href="https://doi.org/10.1038/s42003-025-08453-6" target="_blank" rel="noopener">3BTRON: A Blood-Brain Barrier Recognition Network</a></p>
+            <p class="pub-by">Nan Fletcher-Lloyd, Isabel Bravo-Ferrer, Katrine Gaasdal-Bech, Blanca Díaz Castro, Payam Barnaghi</p>
+            <p class="pub-in"><cite>Communications Biology</cite> 8(1), 1001 <a class="code-link" href="https://github.com/tmi-lab/3BTRON" target="_blank" rel="noopener">Code<span class="sr-only"> for 3BTRON: A Blood-Brain Barrier Recognition Network</span></a></p>
+          </li>
+          <li data-topics="methods">
+            <p class="pub-title"><a href="https://proceedings.mlr.press/v267/chen25f.html" target="_blank" rel="noopener">A Closer Look at Transformers for Time Series Forecasting: Understanding Why They Work and Where They Struggle</a></p>
+            <p class="pub-by">Yu Chen, Nathalia Céspedes, Payam Barnaghi</p>
+            <p class="pub-in"><cite>International Conference on Machine Learning (ICML), PMLR</cite> 267, 7763–7780 <a class="code-link" href="https://github.com/tmi-lab/TimeSeries-Transformers-Analysis" target="_blank" rel="noopener">Code<span class="sr-only"> for A Closer Look at Transformers for Time Series Forecasting: Understanding Why They Work and Where They Struggle</span></a></p>
+          </li>
+          <li data-topics="methods dementia">
+            <p class="pub-title"><a href="https://proceedings.mlr.press/v267/capstick25a.html" target="_blank" rel="noopener">AutoElicit: Using Large Language Models for Expert Prior Elicitation in Predictive Modelling</a></p>
+            <p class="pub-by">Alexander Capstick, Rahul G. Krishnan, Payam Barnaghi</p>
+            <p class="pub-in"><cite>International Conference on Machine Learning (ICML), PMLR</cite> 267, 6746–6777 <a class="code-link" href="https://github.com/tmi-lab/autoelicit" target="_blank" rel="noopener">Code<span class="sr-only"> for AutoElicit: Using Large Language Models for Expert Prior Elicitation in Predictive Modelling</span></a></p>
+          </li>
+          <li data-topics="health methods">
+            <p class="pub-title"><a href="https://doi.org/10.1038/s41746-025-01806-9" target="_blank" rel="noopener">Identifying clusters of people with Multiple Long-Term Conditions using Large Language Models: a population-based study</a></p>
+            <p class="pub-by">Alexander Smith, Thomas Beaney, Carinna Hockham, Bowen Su, Paul Elliott, Laura Downey, Spiros Denaxas, Payam Barnaghi, Abbas Dehghan, Ioanna Tzoulaki</p>
+            <p class="pub-in"><cite>npj Digital Medicine</cite> 8(1), 453</p>
+          </li>
+          <li data-topics="children">
+            <p class="pub-title"><a href="https://doi.org/10.1016/j.eclinm.2025.103255" target="_blank" rel="noopener">Predicting cardiovascular deterioration in a paediatric intensive care unit (PicEWS): a machine learning modelling study of routinely collected health-care data</a></p>
+            <p class="pub-by">Dan Fredman Stein, Michael J Carter, John Booth, Mark J Peters, Samiran Ray, Neil J Sebire, Payam Barnaghi, Mario Cortina-Borja</p>
+            <p class="pub-in"><cite>eClinicalMedicine</cite> 85, 103255</p>
+          </li>
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1016/j.ebiom.2025.105782" target="_blank" rel="noopener">Wearables-derived risk score for unintrusive detection of α-synuclein aggregation or dopaminergic deficit</a></p>
+            <p class="pub-by">Ann-Kathrin Schalkamp, Kathryn J Peall, Neil A Harrison, Valentina Escott-Price, Payam Barnaghi, Cynthia Sandor</p>
+            <p class="pub-in"><cite>eBioMedicine</cite> 117, 105782</p>
+          </li>
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1016/j.eclinm.2024.103032" target="_blank" rel="noopener">An interpretable machine learning tool for in-home monitoring of agitation episodes in people living with dementia: a proof-of-concept study</a></p>
+            <p class="pub-by">Marirena Bafaloukou, Ann-Kathrin Schalkamp, Nan Fletcher-Lloyd, Alex Capstick, Chloe Walsh, Cynthia Sandor, Samaneh Kouchaki, CR&amp;T Group, Ramin Nilforooshan, Payam Barnaghi</p>
+            <p class="pub-in"><cite>eClinicalMedicine</cite> 80, 103032</p>
+          </li>
+          <li data-topics="children methods">
+            <p class="pub-title"><a href="https://doi.org/10.1186/s12911-024-02812-9" target="_blank" rel="noopener">Discovering patient groups in sequential electronic healthcare data using unsupervised representation learning</a></p>
+            <p class="pub-by">Jingteng Li, Kimberley R Zakka, John Booth, Louise Rigny, Samiran Ray, Mario Cortina-Borja, Payam Barnaghi, Neil Sebire</p>
+            <p class="pub-in"><cite>BMC Medical Informatics and Decision Making</cite> 25(1), 45</p>
+          </li>
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1038/s43856-024-00724-3" target="_blank" rel="noopener">Longitudinal study of care needs and behavioural changes in people living with dementia using in-home assessment data</a></p>
+            <p class="pub-by">Chloe Walsh, Alexander Capstick, Nan Fletcher-Lloyd, Jessica True, CR&amp;T Group, Ramin Nilforooshan, Payam Barnaghi</p>
+            <p class="pub-in"><cite>Communications Medicine</cite> 5(1), 14</p>
+          </li>
+        </ul>
+      </details>
+      <details class="year">
+        <summary>2024</summary>
+        <ul class="pubs">
+          <li data-topics="dementia health">
+            <p class="pub-title"><a href="https://doi.org/10.1177/01622439241302519" target="_blank" rel="noopener">Ethics and Artificial Intelligence in the Interdisciplinary Collaborations of Smart Care</a></p>
+            <p class="pub-by">Christine Hine, Payam Barnaghi</p>
+            <p class="pub-in"><cite>Science, Technology, &amp; Human Values</cite></p>
+          </li>
+          <li data-topics="dementia methods">
+            <p class="pub-title"><a href="https://doi.org/10.1016/j.compbiomed.2024.109287" target="_blank" rel="noopener">Utilizing graph neural networks for adverse health detection and personalized decision making in sensor-based remote monitoring for dementia care</a></p>
+            <p class="pub-by">Nivedita Bijlani, Oscar Mendez Maldonado, Ramin Nilforooshan, CR&amp;T Group, Payam Barnaghi, Samaneh Kouchaki</p>
+            <p class="pub-in"><cite>Computers in Biology and Medicine</cite> 183, 109287</p>
+          </li>
+          <li data-topics="dementia methods">
+            <p class="pub-title"><a href="https://doi.org/10.1109/HealthCom60970.2024.10880784" target="_blank" rel="noopener">Urinary Tract Infection Detection in Digital Remote Monitoring: Strategies for Managing Participant-Specific Prediction Complexity</a></p>
+            <p class="pub-by">Kexin Fan, Alexander Capstick, Ramin Nilforooshan, Payam Barnaghi</p>
+            <p class="pub-in"><cite>IEEE International Conference on E-health Networking, Application &amp; Services (HealthCom)</cite> 1–6</p>
+          </li>
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1038/s43856-024-00646-0" target="_blank" rel="noopener">Assessment of sleep patterns in dementia and general population cohorts using passive in-home monitoring technologies</a></p>
+            <p class="pub-by">Louise Rigny, Nan Fletcher-Lloyd, Alex Capstick, Ramin Nilforooshan, Payam Barnaghi</p>
+            <p class="pub-in"><cite>Communications Medicine</cite> 4(1), 222</p>
+          </li>
+          <li data-topics="health">
+            <p class="pub-title"><a href="https://doi.org/10.1186/s12877-024-05397-0" target="_blank" rel="noopener">Experiences with home monitoring technology in older adults with traumatic brain injury: a qualitative study</a></p>
+            <p class="pub-by">Megan E Parkinson, Rebecca M Smith, Karen Tanious and 12 others, including Payam Barnaghi</p>
+            <p class="pub-in"><cite>BMC Geriatrics</cite> 24(1), 796</p>
+          </li>
+          <li data-topics="dementia methods">
+            <p class="pub-title"><a href="https://doi.org/10.1109/EMBC53108.2024.10781973" target="_blank" rel="noopener">Computer vision-inspired contrastive learning for self-supervised anomaly detection in sensor-based remote healthcare monitoring</a></p>
+            <p class="pub-by">Nivedita Bijlani, Maowen Yin, Gustavo Carneiro, Payam Barnaghi, Samaneh Kouchaki</p>
+            <p class="pub-in"><cite>Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)</cite> 2024, 1–5</p>
+          </li>
+          <li data-topics="methods dementia">
+            <p class="pub-title"><a href="https://arxiv.org/abs/2405.04494" target="_blank" rel="noopener">Representation Learning of Daily Movement Data Using Text Encoders</a></p>
+            <p class="pub-by">Alexander Capstick, Tianyu Cui, Yu Chen, Payam Barnaghi</p>
+            <p class="pub-in"><cite>ICLR Workshop on Learning from Time Series for Health</cite> <a class="code-link" href="https://github.com/tmi-lab/Text-Encoders-For-Daily-Movement-Data" target="_blank" rel="noopener">Code<span class="sr-only"> for Representation Learning of Daily Movement Data Using Text Encoders</span></a></p>
+          </li>
+          <li data-topics="dementia methods">
+            <p class="pub-title"><a href="https://doi.org/10.1016/j.artmed.2024.102821" target="_blank" rel="noopener">Analyzing entropy features in time-series data for pattern recognition in neurological conditions</a></p>
+            <p class="pub-by">Yushan Huang, Yuchen Zhao, Alexander Capstick, Francesca Palermo, Hamed Haddadi, Payam Barnaghi</p>
+            <p class="pub-in"><cite>Artificial Intelligence in Medicine</cite> 150, 102821 <a class="code-link" href="https://github.com/tmi-lab/EntropyPipeline" target="_blank" rel="noopener">Code<span class="sr-only"> for Analyzing entropy features in time-series data for pattern recognition in neurological conditions</span></a></p>
+          </li>
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1109/JIOT.2023.3291652" target="_blank" rel="noopener">A Markov Chain Model for Identifying Changes in Daily Activity Patterns of People Living With Dementia</a></p>
+            <p class="pub-by">Nan Fletcher-Lloyd, Alina-Irina Serban, Magdalena Kolanko, David Wingfield, Danielle Wilson, Ramin Nilforooshan, Payam Barnaghi, Eyal Soreq</p>
+            <p class="pub-in"><cite>IEEE Internet of Things Journal</cite> 11(2), 2244–2254 <a class="code-link" href="https://github.com/tmi-lab/Markov-Chain-Model" target="_blank" rel="noopener">Code<span class="sr-only"> for A Markov Chain Model for Identifying Changes in Daily Activity Patterns of People Living With Dementia</span></a></p>
+          </li>
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1038/s41746-023-00995-5" target="_blank" rel="noopener">Digital remote monitoring for screening and early detection of urinary tract infections</a></p>
+            <p class="pub-by">Alexander Capstick, Francesca Palermo, Kimberley Zakka and 17 others, including Payam Barnaghi</p>
+            <p class="pub-in"><cite>npj Digital Medicine</cite> 7(1), 11</p>
+          </li>
+        </ul>
+      </details>
+      <details class="year">
+        <summary>2023</summary>
+        <ul class="pubs">
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1109/JIOT.2023.3290833" target="_blank" rel="noopener">Discovering Behavioral Patterns Using Conversational Technology for In-Home Health and Well-Being Monitoring</a></p>
+            <p class="pub-by">Maria R. Lima, Ting Su, Melanie Jouaiti, Maitreyee Wairagkar, Paresh Malhotra, Eyal Soreq, Payam Barnaghi, Ravi Vaidyanathan</p>
+            <p class="pub-in"><cite>IEEE Internet of Things Journal</cite> 10(21), 18537–18552</p>
+          </li>
+          <li data-topics="dementia">
+            <p class="pub-title"><a href="https://doi.org/10.1038/s41597-023-02519-y" target="_blank" rel="noopener">TIHM: An open dataset for remote healthcare monitoring in dementia</a></p>
+            <p class="pub-by">Francesca Palermo, Yu Chen, Alexander Capstick and 10 others, including Payam Barnaghi</p>
+            <p class="pub-in"><cite>Scientific Data</cite> 10(1), 606 <a class="code-link" href="https://github.com/tmi-lab/TIHM-Dataset" target="_blank" rel="noopener">Code<span class="sr-only"> for TIHM: An open dataset for remote healthcare monitoring in dementia</span></a></p>
+          </li>
+          <li data-topics="health">
+            <p class="pub-title"><a href="https://doi.org/10.1002/acn3.51849" target="_blank" rel="noopener">Using home monitoring technology to study the effects of traumatic brain injury in older multimorbid adults</a></p>
+            <p class="pub-by">Megan E Parkinson, Rebecca Doherty, Francesca Curtis and 9 others, including Payam Barnaghi</p>
+            <p class="pub-in"><cite>Annals of Clinical and Translational Neurology</cite> 10(9), 1688–1694</p>
+          </li>
+          <li data-topics="health">
+            <p class="pub-title"><a href="https://doi.org/10.1016/j.soncn.2023.151433" target="_blank" rel="noopener">Digital Transformation of Cancer Care in the Era of Big Data, Artificial Intelligence and Data-Driven Interventions: Navigating the Field</a></p>
+            <p class="pub-by">Nikolaos Papachristou, Grigorios Kotronoulas, Nikolaos Dikaios, Sarah J Allison, Harietta Eleftherochorinou, Taranpreet Rai, Holger Kunz, Payam Barnaghi, Christine Miaskowski, Panagiotis D Bamidis</p>
+            <p class="pub-in"><cite>Seminars in Oncology Nursing</cite> 39(3), 151433</p>
+          </li>
+          <li data-topics="health">
+            <p class="pub-title"><a href="https://doi.org/10.1136/bmjopen-2022-068756" target="_blank" rel="noopener">Using home monitoring technology to study the effects of traumatic brain injury on older multimorbid adults: protocol for a feasibility study</a></p>
+            <p class="pub-by">Megan E Parkinson, Melanie Dani, Michael Fertleman, Eyal Soreq, Payam Barnaghi, David J Sharp, Lucia M Li, UK Dementia Research Institute Care Research &amp; Technology Research Group</p>
+            <p class="pub-in"><cite>BMJ Open</cite> 13(5), e068756</p>
+          </li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="wrap" id="software" aria-labelledby="software-h">
+      <h2 id="software-h">Software and data</h2>
+      <p class="intro-line">Our code and datasets are open for others to use and build on. Contributors are named in each repository and paper. You can find everything on <a href="https://github.com/tmi-lab" target="_blank" rel="noopener">our GitHub page</a>.</p>
+      <h3>Dementia and neurodegeneration</h3>
+      <dl class="tools">
+        <div><dt><a href="https://github.com/tmi-lab/theia" target="_blank" rel="noopener">Theia</a></dt><dd>Predicts the rate of cognitive and functional decline, to support care planning.</dd></div>
+        <div><dt><a href="https://github.com/tmi-lab/AD-VD-ChronologicalMapping" target="_blank" rel="noopener">AD-VD Chronological Mapping</a></dt><dd>Maps when other conditions appear before and after Alzheimer’s disease and vascular dementia.</dd></div>
+        <div><dt><a href="https://github.com/tmi-lab/Sleep-Age-Dementia" target="_blank" rel="noopener">Sleep Age and Dementia</a></dt><dd>Estimates sleep age and dementia risk from a sensor under the mattress.</dd></div>
+        <div><dt><a href="https://github.com/tmi-lab/3BTRON" target="_blank" rel="noopener">3BTRON</a></dt><dd>Recognises changes with age in the blood-brain barrier from electron microscopy images.</dd></div>
+        <div><dt><a href="https://github.com/tmi-lab/Markov-Chain-Model" target="_blank" rel="noopener">Markov Chain Model</a></dt><dd>Detects changes in eating and drinking patterns from activity sensors at home.</dd></div>
+        <div><dt><a href="https://github.com/tmi-lab/sake-public" target="_blank" rel="noopener">SAKE</a></dt><dd>Compares MRI preprocessing pipelines, classical machine learning and 3D neural networks for classifying Alzheimer’s disease.</dd></div>
+      </dl>
+      <h3>Children’s health</h3>
+      <dl class="tools">
+        <div><dt><a href="https://github.com/tmi-lab/GOSH-EHR-cardiology" target="_blank" rel="noopener">GOSH EHR Cardiology</a></dt><dd>Predicts short or long hospital stays and finds similar patients in paediatric cardiology.</dd></div>
+      </dl>
+      <h3>Platforms and open datasets</h3>
+      <dl class="tools">
+        <div><dt><a href="https://github.com/tmi-lab/resilient" target="_blank" rel="noopener">Resilient</a></dt><dd>A platform that brings together health data from wearable devices.</dd></div>
+        <div><dt><a href="https://github.com/tmi-lab/Resilient-Platform-and-Dataset" target="_blank" rel="noopener">Resilient Platform and Dataset</a></dt><dd>The dataset and back end for the Resilient platform.</dd></div>
+        <div><dt><a href="https://github.com/tmi-lab/TIHM-Dataset" target="_blank" rel="noopener">TIHM Dataset</a></dt><dd>Activity, sleep, physiology and health event data from the TIHM dementia study.</dd></div>
+      </dl>
+      <h3>Machine learning methods</h3>
+      <dl class="tools">
+        <div><dt><a href="https://github.com/tmi-lab/autoelicit" target="_blank" rel="noopener">AutoElicit</a></dt><dd>Uses large language models to provide expert priors for predictive models.</dd></div>
+        <div><dt><a href="https://github.com/tmi-lab/loss_adapted_plasticity" target="_blank" rel="noopener">Loss Adapted Plasticity</a></dt><dd>Trains neural networks on data from sources of mixed reliability.</dd></div>
+        <div><dt><a href="https://github.com/tmi-lab/TimeSeries-Transformers-Analysis" target="_blank" rel="noopener">TimeSeries Transformers Analysis</a></dt><dd>Benchmarks and explains transformer models for time-series forecasting.</dd></div>
+        <div><dt><a href="https://github.com/tmi-lab/EntropyPipeline" target="_blank" rel="noopener">Entropy Pipeline</a></dt><dd>Finds patterns in time-series data with entropy measures.</dd></div>
+        <div><dt><a href="https://github.com/tmi-lab/Text-Encoders-For-Daily-Movement-Data" target="_blank" rel="noopener">Text Encoders for Daily Movement Data</a></dt><dd>Represents movement data with text encoders.</dd></div>
+      </dl>
+      <h3>Research support</h3>
+      <dl class="tools">
+        <div><dt><a href="https://github.com/tmi-lab/CohortLearn" target="_blank" rel="noopener">CohortLearn</a></dt><dd>Builds matched cohorts from electronic health records with target trial emulation.</dd></div>
+        <div><dt><a href="https://github.com/tmi-lab/ukb-dnanexus-accessibility-css" target="_blank" rel="noopener">UK Biobank DNAnexus Accessibility CSS</a></dt><dd>Makes the UK Biobank research platform easier to read.</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap" id="teaching" aria-labelledby="teaching-h">
+      <h2 id="teaching-h">Teaching</h2>
+      <p class="intro-line">Our lab offers the Machine Learning for Neuroscience module for MSc Computational Neuroscience students at Imperial College London. It is taught by Professor Payam Barnaghi in the spring semester. The slides, notes and lab notebooks are open to everyone.</p>
+      <p class="actions"><a class="button" href="https://ml4ns.github.io/">Visit the module website</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div id="contact">
+        <h2>Contact</h2>
+        <p>For collaborations or questions, email Payam Barnaghi at <a href="mailto:p.barnaghi@imperial.ac.uk">p.barnaghi@imperial.ac.uk</a>.</p>
+        <p>If you spot anything incorrect or broken on this website, please let us know.</p>
+      </div>
+      <div id="affiliation">
+        <h2>Affiliations</h2>
+        <p><a href="https://www.imperial.ac.uk/" target="_blank" rel="noopener">Department of Brain Sciences, Imperial College London</a></p>
+        <p><a href="https://ukdri.ac.uk/centres/care-research-technology" target="_blank" rel="noopener">Care Research and Technology Centre, UK Dementia Research Institute</a></p>
+      </div>
+      <div id="links">
+        <h2>Links</h2>
+        <p><a href="https://github.com/tmi-lab" target="_blank" rel="noopener">TMI Lab on GitHub</a></p>
+        <p><a href="https://ml4ns.github.io/">Machine Learning for Neuroscience</a></p>
       </div>
     </div>
+  </footer>
 
-  </div><!-- /header-image -->
-
-  <div class="container">
-
-    <!-- START THE FEATURETTES -->
-
-    <hr class="featurette-divider">
-    <div class="featurette" id="people">
-      <h3 class="featurette-heading">Team</h3>
-
-      <div class="staff-image-container">
-        <ul class="staff-image-list">
-
-          <li>
-            <div><a href="https://www.linkedin.com/in/nan-fletcher-lloyd/" target="_blank"><img class="staff-image researcher"
-                  src="./assets/nan_fletcher_lloyd.jpeg"></a>
-              <p class="staff-names">Nan Fletcher-Lloyd</p>
-            </div>
-          </li>
-
-          
-          <li>
-            <div><a href="https://www.linkedin.com/in/oliviapownall/" target="_blank"><img 
-                  class="staff-image phd" src="./assets/Olivia_Pownall.jpeg"></a>
-              <p class="staff-names">Olivia Pownall</p>
-            </div>
-          </li>
-
-          
-           <li>
-            <div><a href="https://www.linkedin.com/in/tom-jodrell-b189092a9/" target="_blank"><img 
-                  class="staff-image phd" src="./assets/tom_jodrell.jpeg"></a>
-              <p class="staff-names">Tom Jodrell</p>
-            </div>
-          </li>
-
-          
-          <li>
-            <div><a href="https://www.linkedin.com/in/marco-reed-48b18a251/" target="_blank"><img 
-                  class="staff-image phd" src="./assets/marco_reed.jpeg"></a>
-              <p class="staff-names">Marco Reed</p>
-            </div>
-          </li>
-
-          
-          <li>
-            <div><img class="staff-image phd" src="./assets/zeinab_ghannam.jpeg">
-              <p class="staff-names">Zeinab Ghannam</p>
-            </div>
-          </li>
-
-          
-          <li>
-            <div><a href="http://www.linkedin.com/in/iona-biggart-b6144a1a9" target="_blank"><img
-                  class="staff-image phd" src="./assets/iona_biggart.jpeg"></a>
-              <p class="staff-names">Iona Biggart</p>
-            </div>
-          </li>
-          
-
-          <li>
-            <div><img
-                  class="staff-image phd" src="./assets/Ivan-1.jpeg"></a>
-              <p class="staff-names">Ivan Savchuk (Collaboration with the DZNE)</p>
-            </div>
-          </li>
-
-  
-          <li>
-            <div><img class="staff-image phd" src="./assets/antigone_fogel.jpeg">
-              <p class="staff-names">Antigone Fogel
-              </p>
-            </div>
-          </li>
-          
-  
-          <li>
-            <div><img class="staff-image phd" src="./assets/louise_rigny.jpeg">
-              <p class="staff-names">Louise Rigny
-              </p>
-            </div>
-          </li>
-
-          
-          <li>
-            <div><img class="staff-image phd" src="./assets/anastasia_gailly_de_taurines.jpeg">
-              <p class="staff-names">Anastasia Gailly de Taurines
-              </p>
-            </div>
-          </li>
-
-          
-          <li>
-            <div><img class="staff-image phd" src="./assets/chloe_walsh.jpeg">
-              <p class="staff-names">Chloe Walsh</p>
-            </div>
-          </li>
-
-          
-          <li>
-            <div><img class="staff-image faculty" src="./assets/samaneh_kouchaki.jpeg">
-              <p class="staff-names">Samaneh Kouchaki</p>
-            </div>
-          </li>
-
-          
-          <li>
-            <div><a href="https://www.imperial.ac.uk/people/p.barnaghi" target="_blank"><img class="staff-image faculty"
-                  src="./assets/payam_barnaghi.jpeg"></a>
-              <p class="staff-names">Payam Barnaghi</p>
-            </div>
-          </li>
-
-
-        </ul>
-
-      </div>
-
-      <div class="staff-image-container">
-        <ul class="staff-image-list">
-          <li>
-            <p class="staff-names msc_student role-label">MSc Student</p>
-          </li>
-
-          <li>
-            <p class="staff-names researcher role-label">Researcher</p>
-          </li>
-
-          <li>
-            <p class="staff-names phd role-label">PhD Student</p>
-          </li>
-
-          <li>
-            <p class="staff-names postdoc role-label">Postdoc</p>
-          </li>
-
-          <li>
-            <p class="staff-names faculty role-label">Faculty</p>
-          </li>
-        </ul>
-      </div>
-
-      <div class="featurette-divider">
-        <h4>Recent Alumni</h4>
-        <p>
-          
-          <a href="https://alexcapstick.github.io/" target="_blank">Alexander Capstick (prev. PhD)</a>, 
-          <a href="https://scholar.google.co.uk/citations?user=VzIxvU4AAAAJ&hl=en"> Nivedita Bijlani (prev. PhD)</a>,
-          <a href="https://yushan-huang.github.io/">Yushan Huang (prev. PhD)</a>, 
-          
-          <a href="" target="_blank">Yu Chen (prev. Postdoc)</a>,
-          <a href="https://francescapalermo.github.io">Francesca Palermo (prev. Postdoc)</a>,
-          <a href="https://www.linkedin.com/in/tianyu-cui-042a24ab/">Tianyu Cui (prev. Postdoc)</a>,
-
-          <a href="https://www.linkedin.com/in/nathaliacespedes02/">Natalia Cespedez (prev. Researcher)</a>,
-          <a href="https://www.linkedin.com/in/ruxandra-mihai-34b742125">Ruxandra Mihai (prev. Researcher)</a>,
-          
-          <a href="" target="_blank">Jin Cui (prev. MPhil)</a>.
-        </p>
-      </div>
-      <br/>
-      
-      <hr class="featurette-divider" id="projects">
-
-        <div>
-          <h4>Our Focus</h4>
-          <p>
-            Our lab develops next-generation machine learning methods to transform clinical care, with a strong focus on dementia, rare and complex conditions, and multimodal biomedical data. 
-            Our work integrates electronic health records (EHR), imaging, genomics, and time-series data to develop predictive, explainable, and clinically deployable models.
-          </p>
-          <br/>
-          <h4>What We Do</h4>
-          <ul class="project-list">
-            <li>Using AI to help detect dementia earlier and support people living with the condition.</li>
-            <li>Understanding health journeys by analysing long-term electronic health records and omics data.</li>
-            <li>Developing new tools that support clinicians in making faster, more informed decisions.</li>
-            <li>Exploring how changes in the body, not just the brain, may contribute to neurodegenerative conditions such as Alzheimer's.</li>
-            <li>Creating clinically-informed AI models that can be safely used in real-world healthcare settings.</li>
-            <li>Developing digital consultation tools to assist clinicians caring for children with rare and complex medical conditions.</li>
-          </ul>
-          <br/>
-          <h4>Our Mission</h4>
-          <p>
-            Our mission is to utilise artificial intelligence to improve the lives of people across the lifespan. 
-            We work with clinicians and people with lived experience to develop accessible tools that support earlier detection of dementia, offer clearer insights into long-term health journeys, and guide better decisions in everyday care. 
-            By combining data from the brain, body, and clinical records, we aim to gain new insights into conditions such as Alzheimer's and to create AI systems that are trustworthy, transparent, and ready for use in real-world healthcare settings. 
-            We also work on rare and complex conditions in paediatric medicine by developing digital consultation tools that can help clinicians make more informed decisions. 
-            Above all, our work is driven by a belief that technology should empower, not replace, the people who care for others. 
-          </p>
-          <br/>
-          <h4>Our Research Funders</h4>
-          <p>
-            Our research has been supported by the UK Dementia Research Institute (UK DRI), Medical Research Council (MRC), 
-            Alzheimer's Research UK, Alzheimer's Society, 
-            UKRI Engineering and Physical Sciences Research Council (EPSRC), 
-            the National Institute for Health and Care Research (NIHR), 
-            Wellcome Trust, the NIHR Imperial Biomedical Research Centre (BRC), 
-            Great Ormond Street Hospital, and the Royal Academy of Engineering.
-          </p>
-          <br/>
-        </div>
-
-<!-- ============================= -->
-<!--     TMI LAB TEAM BIOGRAPHIES  -->
-<!-- ============================= -->
-<style>
-  #tmi-bios p {
-    line-height: 1.6;
-    margin-bottom: 1.4rem;
-    font-size: 1rem; /* matches normal body text */
-  }
-
-  .name-inline {
-    font-weight: 700;
-    color: #0057b8;
-    margin-right: 0.35rem; /* spacing between name and text */
-    white-space: nowrap;   /* keeps name on one line */
-  }
-</style>
-
-<section id="tmi-lab-team" class="content-section">
-  <h4>Our Team</h4>
-
-<p><span class="name-inline">Payam Barnaghi</span> studied computer engineering (BSc), machine intelligence and robotics (MSc) and artificial intelligence (PhD). He is Professor of Machine Intelligence Applied to Medicine and works on advancing AI-driven tools for diagnosing and monitoring neurological, complex, and rare conditions, delivering technologies that inform clinical practice and health policy.</p>
-
-<p><span class="name-inline">Iona Biggart</span> holds a BSc from ETH Zurich and an MSc in Translational Neuroscience from Imperial College London. She is pursuing a joint PhD with GOSH and Imperial, developing AI-based diagnostic-support tools for rare diseases.</p>
-
-<p><span class="name-inline">Nathalia Cespedes</span> studied Biomedical Engineering and completed a Master's in Electronics Engineering in Colombia. She is completing a PhD in Computer Science at Queen Mary University of London while working at Imperial College London.</p>
-
-<p><span class="name-inline">Antigone Fogel</span> holds a BSc in Behavioural Neuroscience from the University of British Columbia and an MSc in Translational Neuroscience from Imperial College London. She is pursuing a PhD on predicting dementia risk and modelling disease trajectories using machine learning and large-scale electronic health records, focusing on explainable, clinically actionable approaches that improve care pathways.</p>
-
-<p><span class="name-inline">Nan Fletcher-Lloyd</span> is a postdoctoral research associate in the Translational Machine Intelligence Lab. She holds a BSc in Biotechnology, an MSc in Translational Neuroscience, and a PhD in Machine Learning for Healthcare from Imperial College London.</p>
-
-<p><span class="name-inline">Zeinab Ghannam</span> holds an MSc in Artificial Intelligence from Loughborough University and a BEng in Informatics Engineering. She is pursuing a PhD focused on causal and machine learning approaches for earlier detection and causal understanding of Alzheimer's disease and vascular dementia.</p>
-
-<p><span class="name-inline">Tom Jodrell</span> studied Physics at Durham University, focusing on neural atom quantum computing, followed by an MSc in AI at Imperial College London. He now applies AI for public benefit, investigating how progression of dementia can be forecasted to improve quality of life through at-home and clinical interventions.</p>
-
-<p><span class="name-inline">Samaneh Kouchaki</span> is a senior lecturer in AI for Healthcare with expertise in compact language models, transformer-based genomics modelling, and multi-modal representation learning.</p>
-
-<p><span class="name-inline">William Li</span> holds a BSc in Mechanical &amp; Electrical Engineering and an MSc in Robotics and Computation. He is a PhD researcher at UCL developing representation-learning methods for electronic healthcare data.</p>
-
-<p><span class="name-inline">Marco Reed</span> completed a BSc in Biochemistry at the University of Bristol and an MSc in Translational Neuroscience at Imperial College London. His PhD develops generative modelling and representation-learning methods for electronic health records in rare and complex paediatric diseases.</p>
-
-<p><span class="name-inline">Louise Rigny</span> completed a BSc in Applied Medical Sciences at UCL and an MSc in Translational Neuroscience at Imperial College London. She is a Data Scientist at GOSH DRIVE and a PhD candidate in Machine Intelligence for Medicine.</p>
-
-<p><span class="name-inline">Anastasia Gailly de Taurines</span> completed a BSc in Neuroscience at King's College London and an MSc in Translational Neuroscience at Imperial College London. Her research focuses on MRI-based biomarkers and machine learning models for dementia.</p>
-
-<p><span class="name-inline">Chloe Walsh</span> holds a BSc in Pharmacology and an MSc in Clinical Neuroscience and works in clinical trial delivery at Surrey and Borders Partnership NHS Foundation Trust. She is undertaking a PhD developing machine learning methods applied to healthcare records to identify early patterns preceding dementia diagnosis.</p>
-<br>
-</section>
-
-<!-- Optional minimal CSS -->
-<style>
-  #tmi-lab-team .person {
-    margin-bottom: 2rem;
-  }
-  #tmi-lab-team h3 {
-    margin-bottom: 0.3rem;
-  }
-  #tmi-lab-team p {
-    margin-top: 0;
-    line-height: 1.5;
-  }
-</style>
-
-
-      <hr class=" featurette-divider" id="teaching">
-
-      <div class="featurette">
-        <h3 class="featurette-heading">Teaching</h3>
-        <p>
-          Our lab offers the "Machine Learning for Neuroscience" module for MSc Computational Neuroscience students at Imperial College London. 
-          The module is taught by Professor Payam Barnaghi and runs during the Spring semester.
-          More information can be found
-          at: <a href="https://ml4ns.github.io/" target="_blank">https://ml4ns.github.io/</a>
-        </p>
-
-      </div>
-
-
-      <hr class="featurette-divider" id="publications">
-
-      <div class="featurette">
-        <h3 class="featurette-heading">Publications</h3>
-        <div>
-          <p>Some of our recent publications are listed below:</p>
-          <ul class="project-list" id="pubbib"></ul>
-          <div style="display: flex;">
-            <button id="showMoreButton">Show More</button>
-            <button id="showLessButton">Show Less</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- /END THE FEATURETTES -->
-
-
-<!-- ============================= -->
-<!--   TMI LAB OPEN-SOURCE REPOS   -->
-<!-- ============================= -->
-<br>
-
-
-<section id="tmi-lab-repositories" class="content-section">
-
-  <h3 class="featurette-heading">Open-Source Tools and Software</h3>
-  <p class="subtitle">A list of our public research software and datasets. 
-    <br>Detailed list: <a href="https://github.com/orgs/tmi-lab/repositories" target="_blank"> https://github.com/orgs/tmi-lab/repositories</a>
-    <br>
-    Developers and contributors are acknowledged in the repository and associated publications.
-  </p>
-
-  <!-- =============================== -->
-  <!-- Dementia & Neurodegeneration    -->
-  <!-- =============================== -->
-  <div class="repo-group">
-    <h3>🧠 Dementia & Neurodegeneration Related Tools</h3>
-    <p class="tagline">AI tools advancing understanding, prediction, and monitoring in dementia.</p>
-    <ul>
-      <li><a href="https://github.com/tmi-lab/theia" target="_blank">Theia</a> - Decision-support tool for dementia decline prediction.</li>
-      <li><a href="https://github.com/tmi-lab/AD-VD-ChronologicalMapping" target="_blank">AD-VD Chronological Mapping</a> - Mapping comorbidities in AD and vascular dementia.</li>
-      <li><a href="https://github.com/tmi-lab/Sleep-Age-Dementia">Sleep Biomarker for Dementia</a> - Machine learning models linking sleep patterns to dementia risk.</li>
-      <li><a href="https://github.com/tmi-lab/3BTRON" target="_blank">3BTRON</a> - Blood-brain barrier recognition network.</li>
-      <li><a href="https://github.com/tmi-lab/Markov-Chain-Model" target="_blank">Analysing Activity Patterns </a> - A Markov-chain model for detecting changes in eating and drinking patterns using in-home activity monitoring data.</li>
-      <li><a href="https://github.com/tmi-lab/sake-public" target="_blank">SAKE</a> - The Swiss Army KnifE for brain MRI research: Systematic benchmarking of T1-MRI preprocessing pipelines and classical machine learning models against 3D CNNs for Alzheimer's disease classification.</li>
-    </ul>
-  </div>
-
-  <div class="repo-group">
-    <h3>🩺 Rare and Complex Conditions, Tools for Paediatric Medicine</h3>
-    <p class="tagline">AI tools for electronic health record (EHR) data analysis and paediatric medicine.</p>
-    <ul>
-      <li>
-          <a href="https://github.com/tmi-lab/GOSH-EHR-cardiology" target="_blank">
-            GOSH EHR Cardiology
-          </a>
-            - ML tools for predicting hospital stay and patient similarity in paediatric cardiology. 
-        </li>
-    </ul>
-  </div>
-  <!-- =============================== -->
-  <!-- Digital Health & Wearables      -->
-  <!-- =============================== -->
-  <div class="repo-group">
-    <h3>📱 Digital Health & Wearable Data Platforms</h3>
-    <p class="tagline">Platforms for real-world, continuous health monitoring.</p>
-    <ul>
-      <li><a href="https://github.com/tmi-lab/resilient" target="_blank">Resilient</a> - Platform integrating wearable-device health data.</li>
-      <li><a href="https://github.com/tmi-lab/Resilient-Platform-and-Dataset" target="_blank">Resilient Platform and Dataset</a> - Dataset and backend for Resilient platform.</li>
-      <li><a href="https://github.com/tmi-lab/TIHM-DatasetTIHM" target="_blank"> TIHM Dataset</a> - multimodal activity, sleep, physiology, and health‑event data from the TIHM 1.5 dementia study.</li>
-    </ul>
-  </div>
-
-  <!-- =============================== -->
-  <!-- ML Methods & Reliability        -->
-  <!-- =============================== -->
-  <div class="repo-group">
-    <h3>📊 Machine Learning Methods & Model Reliability</h3>
-    <p class="tagline">Developing robust, explainable, and reliable ML methods for clinical AI.</p>
-    <ul>
-      <li><a href="https://github.com/tmi-lab/loss_adapted_plasticity" target="_blank">Loss Adapted Plasticity</a> Learning from noisy or out of distributioin (OOD) multi-source data.</li>
-      <li><a href="https://github.com/tmi-lab/EntropyPipeline" target="_blank">Entropy Analysis for Time-seires data </a> - Entropy-based data analysis pipeline.</li>
-      <li> <a href="https://github.com/tmi-lab/TimeSeries-Transformers-Analysis" target="_blank">TimeSeries and Transformers Analysis </a> - Analysis and benchmarking of transformer models for time-series forecasting.</li>
-    </ul>
-  </div>
-
-  <!-- =============================== -->
-  <!-- Representation Learning         -->
-  <!-- =============================== -->
-  <div class="repo-group">
-    <h3>🧩 Representation Learning & Multimodal Modelling</h3>
-    <p class="tagline">Extracting meaningful structure from complex biomedical and behavioural datasets.</p>
-    <ul>
-      <li><a href="https://github.com/tmi-lab/Text-Encoders-For-Daily-Movement-Data" target="_blank">
-        Text‑Encoders for Daily Movement Data</a> - Movement data representations via text encoders.</li>
-    </ul>
-  </div>
-
-  <!-- =============================== -->
-  <!-- LLM‑Driven Prior Elicitation    -->
-  <!-- =============================== -->
-  <div class="repo-group">
-    <h3>📚 LLM-Driven Prior Elicitation & Clinical ML</h3>
-    <p class="tagline">Leveraging large language models to enhance predictive pipelines.</p>
-    <ul>
-      <li><a href="https://github.com/tmi-lab/autoelicit" target="_blank">AutoElicit</a> - LLM-elicited priors for predictive modelling.</li>
-    </ul>
-  </div>
-
-  <!-- =============================== -->
-  <!-- Tools & support   -->
-  <!-- =============================== -->
-  <div class="repo-group">
-    <h3>🛠️ Tools & Support Software</h3>
-    <p class="tagline">Utilities that improve usability, accessibility, and workflow support for clinical and research environments.</p>
-    <ul>
-      <li><a href="https://github.com/tmi-lab/ukb-dnanexus-accessibility-css"> UK Biobank-DNANexus Accessibility CSS </a> - Accessibility-enhancing CSS for UKBB DNAnexus interface.</li>
-      <li><a href="https://github.com/tmi-lab/ClinicalTrialsRetentionRatePrediction" target="_blank"> Clinical Trials Retention Rate Prediction </a> - Machine learning models for predicting retention rate in clinical trials.</li>
-    </ul>
-  </div>
-
-</section>
-
-<hr class=" featurette-divider" id="contact">
-
-      <div class="featurette">
-        <h3 class="featurette-heading">Contact Us</h3>
-        <p>If you want to contact us for collaborations or questions, please feel free to contact us at the following:
-          <a href="mailto: p.barnaghi@imperial.ac.uk">p.barnaghi@imperial.ac.uk</a>
-        </p>
-
-      </div>
-
-
-      <hr class="featurette-divider" id="affiliation">
-
-      <div class="featurette">
-        <h3 class="featurette-heading">Affiliations</h3>
-        <ul>
-          <li><a target="_blank" href="https://www.imperial.ac.uk/">Department of Brain Sciences, Imperial College
-              London</a></li>
-          <li><a target="_blank" href="https://ukdri.ac.uk/centres/care-research-technology">
-            Care Research and Technology Centre, The UK Dementia Research Institute</a></li>
-        </ul>
-
-      </div>
-
-
-<!-- Optional minimal CSS (add to main.css if desired) -->
-<style>
-  #tmi-lab-repositories ul {
-    list-style-type: disc;
-    margin-left: 20px;
-  }
-  .repo-group { margin-bottom: 2rem; }
-  .repo-group h3 { margin-bottom: 0.3rem; }
-  .tagline { font-style: italic; margin-bottom: 0.5rem; color: #555; }
-</style>
-
-
-      <!-- FOOTER -->
-      <footer>
-        <p class="foot-text">Thank you for reading. If you spot anything incorrect or broken on this website, please
-          contact Tom!</p>
-      </footer>
-      <!-- /END OF FOOTER -->
-
-    </div><!-- /container -->
-
-    <!-- JavaScript -->
-    <script src="js/jquery-1.10.2.js"></script>
-    <script src="js/bootstrap.js"></script>
-
+  <script src="js/site.js"></script>
 </body>
 
 </html>
