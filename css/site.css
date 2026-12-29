@@ -101,6 +101,11 @@ p, ul, ol { margin: 0; }
 .notice a { font-weight: 600; }
 
 /* Sections */
+.opening { padding-top: 40px; }
+.opening + section.wrap.wrap { padding-top: 36px; }
+.care { max-width: 46em; }
+.care p { margin-top: 6px; }
+.care p + p { margin-top: 14px; }
 section.wrap { padding-top: 60px; }
 section.wrap > h2 { margin-bottom: 14px; }
 .intro-line { overflow-wrap: anywhere; max-width: 46em; font-size: 1.125rem; color: var(--soft); }
