@@ -156,6 +156,7 @@ summary { padding: 12px 0; cursor: pointer; color: var(--heading); font-size: 1.
 .pub-title { max-width: 58em; font-weight: 600; line-height: 1.4; }
 .pub-title a { color: var(--heading); text-decoration-color: var(--soft); }
 .pub-by, .pub-in { max-width: 62em; color: var(--soft); font-size: 1rem; line-height: 1.45; margin-top: 2px; }
+.pub-kind { color: var(--text); font-weight: 600; }
 .code-link { margin-left: 12px; font-weight: 600; }
 
 /* Software */
