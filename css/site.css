@@ -103,6 +103,7 @@ p, ul, ol { margin: 0; }
 /* Sections */
 .opening { padding-top: 60px; }
 .opening + section.wrap.wrap { padding-top: 36px; }
+.course { margin-top: 24px; }
 .care { max-width: 46em; }
 .care p { margin-top: 6px; }
 .care p + p { margin-top: 14px; }
