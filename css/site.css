@@ -101,7 +101,8 @@ p, ul, ol { margin: 0; }
 .notice a { font-weight: 600; }
 
 /* Sections */
-.opening { padding-top: 60px; }
+.opening { padding-top: 48px; }
+.opening .intro-line { max-width: 60em; color: var(--text); }
 .opening + section.wrap.wrap { padding-top: 36px; }
 .course { margin-top: 24px; }
 .care { max-width: 46em; }
