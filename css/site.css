@@ -127,6 +127,13 @@ section > h2 + .flow { margin-top: 0; }
 .legend li::before { content: ""; width: 18px; height: 18px; border-radius: 50%; background: var(--role); }
 .bios { max-width: 46em; padding-bottom: 24px; }
 .bios p + p { margin-top: 14px; }
+/* Awards */
+.team-awards { margin-top: 26px; max-width: 58em; }
+.team-awards + .credit { margin-top: 12px; }
+.awards h3 { margin-top: 16px; font-size: 1.0625rem; }
+.awards ul { max-width: 58em; margin-top: 4px; padding-left: 1.2em; }
+.awards li + li { margin-top: 2px; }
+.awards strong { font-weight: 600; }
 
 /* Expandable parts */
 details { border-block: 1px solid var(--line); }
