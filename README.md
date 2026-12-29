@@ -1,7 +1,5 @@
 # Translational Machine Intelligence Lab
 
-
-Welcome to the GitHub repository for our lab's website, the main web page is located here: [https://tmi-lab.github.io/](https://tmi-lab.github.io/).
-
+This repository holds the source of the TMI Lab website. The page itself is [`index.html`](index.html), and you can read it at [tmi-lab.github.io](https://tmi-lab.github.io/), where you will find our research, team, publications and software.
 
 
