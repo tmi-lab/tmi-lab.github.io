@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing and publishing a paper, TMI Lab, Imperial College London</title>
+  <meta name="description" content="How to prepare a research paper, from the main message to submission. A guide from the TMI Lab at Imperial College London.">
+  <meta property="og:title" content="Writing and publishing a paper">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="How to prepare a research paper, from the main message to submission. A guide from the TMI Lab at Imperial College London.">
+  <meta property="og:url" content="https://tmi-lab.github.io/publication-guide.html">
+  <meta property="og:image" content="https://tmi-lab.github.io/assets/website_preview.jpg">
+  <link rel="canonical" href="https://tmi-lab.github.io/publication-guide.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/guide.css">
+  <script>
+    try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) { }
+  </script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to the main content</a>
+
+  <header class="bar">
+    <div class="wrap">
+      <a class="brand" href="index.html">TMI Lab</a>
+      <button type="button" class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html#people">Team</a></li>
+          <li><a href="index.html#projects">Research</a></li>
+          <li><a href="index.html#publications">Publications</a></li>
+          <li><a href="index.html#software">Software</a></li>
+          <li><a href="index.html#teaching">Teaching</a></li>
+          <li><a href="index.html#guides">Guides</a></li>
+          <li><a href="index.html#awards">Awards</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="theme" aria-pressed="false">Dark theme</button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Writing and publishing a paper</h1>
+          <p class="when"><a href="index.html">Translational Machine Intelligence Lab</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="guide">
+        <p class="lead">This guide is for anyone preparing a research paper, including those writing their first one. Most of it applies to any field. Some parts are about studies that use data or machine learning, and examples from health appear where they help. Requirements vary, so always check the current instructions for authors as well.</p>
+
+        <nav class="contents" aria-labelledby="contents-h">
+          <h2 id="contents-h">Contents</h2>
+          <ol>
+            <li><a href="#message"><span class="num">1</span>Finding the main message</a></li>
+            <li><a href="#abstract"><span class="num">2</span>Writing the abstract</a></li>
+            <li><a href="#introduction"><span class="num">3</span>Setting the scene</a></li>
+            <li><a href="#claims"><span class="num">4</span>Matching every claim to its evidence</a></li>
+            <li><a href="#figures"><span class="num">5</span>Making the figures tell the story</a></li>
+            <li><a href="#data"><span class="num">6</span>Describing the data</a></li>
+            <li><a href="#methods"><span class="num">7</span>Describing and testing the method</a></li>
+            <li><a href="#patients"><span class="num">8</span>Protecting and respecting people</a></li>
+            <li><a href="#discussion"><span class="num">9</span>Being open in the discussion</a></li>
+            <li><a href="#supplement"><span class="num">10</span>Using the supplement well</a></li>
+            <li><a href="#submit"><span class="num">11</span>Before submitting</a></li>
+            <li><a href="#guidelines"><span class="num">12</span>Reporting guidelines</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="message"><span class="num">1</span>Finding the main message</h2>
+        <p>Decide what you want people to remember before you start writing. A list of experiments and an accuracy figure can be correct and still leave readers unsure why the work matters. Try to complete this sentence.</p>
+        <p class="display">This paper shows that [finding], which changes how we think about [problem].</p>
+        <p>If you struggle with it, the paper needs more thought before it needs more writing. These questions can help.</p>
+        <ul>
+          <li>What do we know now that we did not know before?</li>
+          <li>Would the finding still matter if someone had reached it with a different method?</li>
+          <li>Who will do something differently because of it?</li>
+        </ul>
+        <p>Build the paper around one main idea (<a href="https://doi.org/10.1371/journal.pcbi.1005619" target="_blank" rel="noopener">Mensh and Kording, 2017</a>). The scope can be narrow, as long as the contribution within it is clear.</p>
+
+        <h2 id="abstract"><span class="num">2</span>Writing the abstract</h2>
+        <p>Many people will read only the abstract, so it has to make sense on its own to someone outside the field. The order below is our version of a widely used pattern, which moves from the background and the gap to the finding and its meaning (<a href="https://doi.org/10.1371/journal.pcbi.1005619" target="_blank" rel="noopener">Mensh and Kording, 2017</a>).</p>
+        <ol>
+          <li>Start with a fact that is already established.</li>
+          <li>Name the gap in one clause.</li>
+          <li>Move straight to &ldquo;Here we present&rdquo; and say what the work contributes.</li>
+          <li>Give the findings in order, with the numbers that matter most and their uncertainty.</li>
+          <li>Finish with what changes because of the work.</li>
+        </ol>
+        <p>The last step is easy to miss. A reader should be able to tell what to do with the result, even if the answer is that more evidence is needed first.</p>
+        <p>Write the abstract in the present tense, including the results and the conclusions. Where you need to mention a step that was completed, such as how the data were collected, the past tense is fine.</p>
+
+        <h2 id="introduction"><span class="num">3</span>Setting the scene</h2>
+        <p>Many of your readers will work in other fields. In the first few paragraphs, explain what the problem is, whom or what it affects, what is done about it today and why that falls short. Support each of these with a source you have read.</p>
+        <p>State your contribution early and in plain words. Say how it differs from earlier work, including relevant methods from neighbouring fields, and give that work proper credit.</p>
+
+        <h2 id="claims"><span class="num">4</span>Matching every claim to its evidence</h2>
+        <ul>
+          <li>Two things that occur together are not necessarily cause and effect. Use causal words only when the study was designed to support them.</li>
+          <li>Finding no evidence of an effect is different from showing that there is none (<a href="https://doi.org/10.1136/bmj.311.7003.485" target="_blank" rel="noopener">Altman and Bland, 1995</a>). Report the uncertainty.</li>
+          <li>Records show what somebody entered in a system, and they can be incomplete or wrong.</li>
+          <li>A possible use is only a possibility until it has been tested in practice.</li>
+          <li>Claims to be the first or the largest need a search to back them up. If you cannot show it, leave it out.</li>
+        </ul>
+        <p>Write about what you found before how you found it. &ldquo;We identified&rdquo; is usually a stronger opening than &ldquo;we built a model&rdquo;, provided that the evidence supports it.</p>
+
+        <h2 id="figures"><span class="num">5</span>Making the figures tell the story</h2>
+        <ul>
+          <li>Use the first figure to give an overview of the study, from the problem and the data to the result and what it could mean.</li>
+          <li>Make each figure understandable without the main text, and explain its main point in the legend.</li>
+          <li>Show uncertainty wherever you show an estimate, and define it in the legend.</li>
+          <li>Choose colours that readers with colour vision deficiency can tell apart (<a href="https://doi.org/10.1038/s41467-020-19160-7" target="_blank" rel="noopener">Crameri et al., 2020</a>), and check the text size at the printed width.</li>
+          <li>Check that no figure, legend or file contains information that could identify a person.</li>
+        </ul>
+
+        <h2 id="data"><span class="num">6</span>Describing the data</h2>
+        <p>Readers need enough detail to judge who the results apply to.</p>
+        <ul>
+          <li>Where the data came from, and how others can apply for access</li>
+          <li>Who or what was included and excluded, how many there were, their main characteristics and the period covered</li>
+          <li>How much was missing, whether there was a pattern to it, and what you did about it</li>
+          <li>Each step used to clean or prepare the data, in the order it was done</li>
+          <li>For records collected over time, how often they were made and which coding systems were used</li>
+          <li>For images and sensors, the device, its settings and how the recordings were made</li>
+          <li>Likely sources of bias, such as who was sampled, how things were measured and differences between sites</li>
+        </ul>
+
+        <h2 id="methods"><span class="num">7</span>Describing and testing the method</h2>
+        <p>Someone who was not involved should be able to repeat the study from the paper and its supplement. The points below are for studies that train a model to make predictions.</p>
+        <ul>
+          <li>Explain why you chose the model, and compare it with simple ones.</li>
+          <li>Report how the model was trained, including the settings you tried and how you chose between them.</li>
+          <li>Test the model on examples it has never seen. When the data come from people, keep all the records of one person on the same side of the split.</li>
+          <li>If the model is meant to predict the future, test it on data from a later period.</li>
+          <li>Work out every preparation step, such as filling in missing values or rescaling, from the training data alone. Otherwise information from the test data leaks into the model (<a href="https://doi.org/10.1016/j.patter.2023.100804" target="_blank" rel="noopener">Kapoor and Narayanan, 2023</a>).</li>
+          <li>Check that predicted risks match what happens. Among all the cases given a risk of 20%, the event should happen in about 20 of every 100. This is called calibration (<a href="https://doi.org/10.1186/s12916-019-1466-7" target="_blank" rel="noopener">Van Calster et al., 2019</a>).</li>
+          <li>Show how uncertain the main results are, for example with confidence intervals.</li>
+          <li>Repeat the analysis with other reasonable choices, and see whether the conclusion holds.</li>
+          <li>Remove parts of the model or the data to find out what the result depends on.</li>
+        </ul>
+        <p>Test the work on data from another group of people or another place whenever you can. Where no suitable data exist, as can happen with rare diseases, explain why, use the strongest alternative you have and keep the claims within what was tested.</p>
+        <p>If you use methods that explain a model, use them to answer a question about the subject you are studying. Something that is important to a model is not necessarily a cause of the outcome.</p>
+
+        <h2 id="patients"><span class="num">8</span>Protecting and respecting people</h2>
+        <p>Behind most data about people are individuals who agreed to take part or whose records were used. Readers should be able to see that they were treated fairly.</p>
+        <ul>
+          <li>State the ethics approval or exemption, and the basis for using the data.</li>
+          <li>Explain who was responsible for the data, where they were kept and how they were protected.</li>
+          <li>Very small numbers in a table or figure can reveal who someone is. Follow the data provider&rsquo;s rules on what may be shown.</li>
+          <li>If the people affected, such as patients or the public, were involved in the research, describe what they did and what changed because of it.</li>
+          <li>Describe who the work is meant for, how it could fail and what a wrong prediction would mean for a person.</li>
+          <li>Consider whether people might rely on the output too much, and whether it could make existing inequalities worse.</li>
+          <li>Write about people with care, in words they would be comfortable reading.</li>
+        </ul>
+
+        <h2 id="discussion"><span class="num">9</span>Being open in the discussion</h2>
+        <p>Compare your findings with what was known or assumed before. Then set out the limitations that affect this study in particular, and say what each one means for the result. A general list does not help the reader.</p>
+        <p>Close by saying what has to happen before the work can be used in practice. Be realistic about the time, the cost and the evidence still needed.</p>
+
+        <h2 id="supplement"><span class="num">10</span>Using the supplement well</h2>
+        <p>Use it for the detail that lets others check the work. This includes settings, definitions, a more detailed description of the data and every additional analysis, including those that showed little or nothing. Show where the method goes wrong as well, using examples that cannot identify anyone. Anything the reader needs in order to follow the main idea belongs in the paper itself.</p>
+
+        <h2 id="submit"><span class="num">11</span>Before submitting</h2>
+        <ul>
+          <li>Complete the reporting guideline for your type of study and include it with the submission. These are public checklists of what a paper should report, and two are listed below.</li>
+          <li>Follow the current instructions for authors, and complete any checklist that comes with them.</li>
+          <li>Check that every number agrees across the abstract, text, tables, figures and supplement.</li>
+          <li>Look up every reference, and check that it is cited correctly and supports the sentence it is attached to.</li>
+          <li>Use your own words throughout. Mark and cite any quotation.</li>
+          <li>Include data and code availability statements with links that work.</li>
+          <li>Declare funding, competing interests, related papers and preprints, and any use of AI tools.</li>
+          <li>Define each abbreviation when it first appears.</li>
+          <li>Make sure that all authors have read and approved the final version.</li>
+        </ul>
+        <p>Then ask a colleague from another field to read the title, the abstract and the first figure, and to tell you what the paper says. If their answer does not match your main message, revise it before you submit.</p>
+
+        <h2 id="guidelines"><span class="num">12</span>Reporting guidelines</h2>
+        <p>These two are for studies that use prediction models or language models in health. Other types of study have their own guidelines, so look for the one that fits yours.</p>
+        <ul class="refs">
+          <li><a href="https://doi.org/10.1136/bmj-2023-078378" target="_blank" rel="noopener">TRIPOD+AI</a>, for studies that develop or test a prediction model, with or without machine learning (Collins et al., 2024)</li>
+          <li><a href="https://doi.org/10.1038/s41591-024-03425-5" target="_blank" rel="noopener">TRIPOD-LLM</a>, for studies that use large language models (Gallifant et al., 2025)</li>
+        </ul>
+
+        <h2 id="refs">Sources and further reading</h2>
+        <p><em>A PhD Is Not Enough!</em> by Peter J. Feibelman is Payam Barnaghi&rsquo;s favourite book on doing research. Some of the ideas in this guide were learned from it, and we thank the author (<a href="https://www.hachettebookgroup.com/titles/peter-j-feibelman/a-phd-is-not-enough/9780465022229/" target="_blank" rel="noopener">Feibelman, 2011</a>).</p>
+        <p>Much of the advice in this guide is common practice in research. Where we know of a source that explains a point well, we have cited it.</p>
+        <ul class="refs">
+          <li>Altman DG, Bland JM (1995). <a href="https://doi.org/10.1136/bmj.311.7003.485" target="_blank" rel="noopener">Absence of evidence is not evidence of absence</a>.</li>
+          <li>Collins GS, Moons KGM, Dhiman P, et al. (2024). <a href="https://doi.org/10.1136/bmj-2023-078378" target="_blank" rel="noopener">TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods</a>.</li>
+          <li>Crameri F, Shephard GE, Heron PJ (2020). <a href="https://doi.org/10.1038/s41467-020-19160-7" target="_blank" rel="noopener">The misuse of colour in science communication</a>.</li>
+          <li>Feibelman PJ (2011). <a href="https://www.hachettebookgroup.com/titles/peter-j-feibelman/a-phd-is-not-enough/9780465022229/" target="_blank" rel="noopener">A PhD Is Not Enough! A Guide to Survival in Science</a>.</li>
+          <li>Gallifant J, Afshar M, Ameen S, et al. (2025). <a href="https://doi.org/10.1038/s41591-024-03425-5" target="_blank" rel="noopener">The TRIPOD-LLM reporting guideline for studies using large language models</a>.</li>
+          <li>Kapoor S, Narayanan A (2023). <a href="https://doi.org/10.1016/j.patter.2023.100804" target="_blank" rel="noopener">Leakage and the reproducibility crisis in machine-learning-based science</a>.</li>
+          <li>Mensh B, Kording K (2017). <a href="https://doi.org/10.1371/journal.pcbi.1005619" target="_blank" rel="noopener">Ten simple rules for structuring papers</a>.</li>
+          <li>Van Calster B, McLernon DJ, van Smeden M, et al. (2019). <a href="https://doi.org/10.1186/s12916-019-1466-7" target="_blank" rel="noopener">Calibration: the Achilles heel of predictive analytics</a>.</li>
+        </ul>
+
+        <h2 id="source">About this guide</h2>
+        <p>This guide was written by Payam Barnaghi and the Translational Machine Intelligence Lab. If you are still deciding what to work on, start with our guide to <a href="research-problem-guide.html">choosing a research problem</a>.</p>
+        <p>We are grateful to the Royal Academy of Engineering and Great Ormond Street Hospital, who support Payam Barnaghi&rsquo;s <a href="https://raeng.org.uk/programmes-and-prizes/programmes/uk-grants-and-prizes/support-for-research/research-awardees/research-chairs-and-senior-research-fellowships-awardees/cohort-17-and-18-2023-24/professor-payam-barnaghi/" target="_blank" rel="noopener">Research Chair</a>, and to the UK Dementia Research Institute, which supports <a href="https://ukdri.ac.uk/labs/barnaghi-lab" target="_blank" rel="noopener">our lab</a>. Their support makes our research possible and gives us time to share what we learn with a wider audience.</p>
+        <p>This text is based on our internal lab guidelines. Claude, an AI assistant made by Anthropic, was used to rewrite, edit and format it for this page. Payam Barnaghi has reviewed the content and is responsible for any mistakes.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div id="contact">
+        <h2>Contact</h2>
+        <p>For collaborations or questions, please email Payam Barnaghi at <a href="mailto:p.barnaghi@imperial.ac.uk">p.barnaghi@imperial.ac.uk</a>.</p>
+        <p>If you spot anything incorrect or broken on this website, please let us know.</p>
+      </div>
+      <div id="affiliation">
+        <h2>Affiliations</h2>
+        <p><a href="https://www.imperial.ac.uk/" target="_blank" rel="noopener">Department of Brain Sciences, Imperial College London</a></p>
+        <p><a href="https://ukdri.ac.uk/centres/care-research-technology" target="_blank" rel="noopener">Care Research and Technology Centre, UK Dementia Research Institute</a></p>
+      </div>
+      <div id="links">
+        <h2>Links</h2>
+        <p><a href="https://github.com/tmi-lab" target="_blank" rel="noopener">TMI Lab on GitHub</a></p>
+        <p><a href="https://ml4ns.github.io/">Machine Learning for Neuroscience</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/guide.js"></script>
+</body>
+
+</html>

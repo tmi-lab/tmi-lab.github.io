@@ -1,0 +1,21 @@
+/* Extra styles for the two guide pages. Loaded after site.css. */
+.hero .hero-text { padding: 40px 0 38px; }
+.guide { max-width: 46em; }
+.guide p { margin-top: 12px; }
+.guide ul, .guide ol { margin-top: 12px; padding-left: 1.3em; }
+.guide li + li { margin-top: 7px; }
+.guide h2 { margin-top: 52px; }
+.guide .lead { margin-top: 0; }
+.num { display: inline-block; min-width: 1.9em; }
+/* Contents, set like the contents page of a book */
+.guide .contents { margin-top: 32px; padding: 18px 0 20px; border-block: 1px solid var(--line); }
+.guide .contents h2 { margin: 0; font-size: 1.125rem; }
+.guide .contents ol { list-style: none; padding: 0; margin-top: 8px; }
+.guide .contents li + li { margin-top: 3px; }
+.contents a { color: var(--text); text-decoration: none; }
+.contents a:hover { text-decoration: underline; }
+.contents .num { min-width: 2.1em; }
+/* A sentence for the reader to complete, set apart like a displayed equation */
+.guide .display { margin: 20px 0 20px 2.1em; font-style: italic; color: var(--heading); }
+@media (max-width: 560px) { .guide h2 { margin-top: 44px; } .guide .display { margin-left: 1.2em; } }
+@media print { .menu, .theme { display: none; } .guide { max-width: none; } }
